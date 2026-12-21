@@ -78,6 +78,13 @@
     .gift-price a { color: var(--violet); }
     .gift-price a:focus-visible { outline: 2px solid var(--violet); outline-offset: 3px; }
     .price-note { font-size: .9rem; }
+    .signature {
+      display: flex;
+      justify-content: center;
+      border-top: 1px solid var(--rule);
+      padding-top: 1.25rem;
+    }
+    .signature img { height: auto; }
     @media (max-width: 35rem) { ul { grid-template-columns: 1fr; } }
   </style>
 </head>
@@ -177,6 +184,9 @@
         <a class="terminal" href="https://www.grabadonline.com/herramientas/751-gubia-pfeil-v-extrafina.html" aria-labelledby="shop-11 gift-11" id="shop-11">[Grabadonline]</a>
       </li>
     </ul>
+    <footer class="signature">
+      <img src="assets/segell-autor.svg" alt="Segell d’autor d’Israel Belchi: una mà amb un ull" width="48" height="62">
+    </footer>
   </main>
 </body>
 </html>
